@@ -15,151 +15,151 @@
 
   var STRINGS = {
     "meta.siteTitle": {
-      en: "Your Name — Your Job Title",
-      fr: "Your Name — Votre titre",
-      it: "Your Name — Il tuo titolo",
-      ja: "Your Name — あなたの肩書き",
-      zh: "Your Name — 你的职位"
+      en: "Manan Lad — Your Job Title",
+      fr: "Manan Lad — Votre titre",
+      it: "Manan Lad — Il tuo titolo",
+      ja: "Manan Lad — あなたの肩書き",
+      zh: "Manan Lad — 你的职位"
     },
     "meta.title.home": {
-      en: "Your Name — Your Job Title",
-      fr: "Your Name — Votre titre",
-      it: "Your Name — Il tuo titolo",
-      ja: "Your Name — あなたの肩書き",
-      zh: "Your Name — 你的职位"
+      en: "Manan Lad — Your Job Title",
+      fr: "Manan Lad — Votre titre",
+      it: "Manan Lad — Il tuo titolo",
+      ja: "Manan Lad — あなたの肩書き",
+      zh: "Manan Lad — 你的职位"
     },
     "meta.title.projects": {
-      en: "Projects — Your Name",
-      fr: "Projets — Your Name",
-      it: "Progetti — Your Name",
-      ja: "プロジェクト — Your Name",
-      zh: "项目 — Your Name"
+      en: "Projects — Manan Lad",
+      fr: "Projets — Manan Lad",
+      it: "Progetti — Manan Lad",
+      ja: "プロジェクト — Manan Lad",
+      zh: "项目 — Manan Lad"
     },
     "meta.title.experience": {
-      en: "Experience — Your Name",
-      fr: "Expérience — Your Name",
-      it: "Esperienza — Your Name",
-      ja: "経歴 — Your Name",
-      zh: "经历 — Your Name"
+      en: "Experience — Manan Lad",
+      fr: "Expérience — Manan Lad",
+      it: "Esperienza — Manan Lad",
+      ja: "経歴 — Manan Lad",
+      zh: "经历 — Manan Lad"
     },
     "meta.title.resources": {
-      en: "Resources — Your Name",
-      fr: "Ressources — Your Name",
-      it: "Risorse — Your Name",
-      ja: "リソース — Your Name",
-      zh: "资源 — Your Name"
+      en: "Resources — Manan Lad",
+      fr: "Ressources — Manan Lad",
+      it: "Risorse — Manan Lad",
+      ja: "リソース — Manan Lad",
+      zh: "资源 — Manan Lad"
     },
     "meta.title.music": {
-      en: "Music — Your Name",
-      fr: "Musique — Your Name",
-      it: "Musica — Your Name",
-      ja: "音楽 — Your Name",
-      zh: "音乐 — Your Name"
+      en: "Music — Manan Lad",
+      fr: "Musique — Manan Lad",
+      it: "Musica — Manan Lad",
+      ja: "音楽 — Manan Lad",
+      zh: "音乐 — Manan Lad"
     },
     "meta.title.blog": {
-      en: "Blog — Your Name",
-      fr: "Blog — Your Name",
-      it: "Blog — Your Name",
-      ja: "ブログ — Your Name",
-      zh: "博客 — Your Name"
+      en: "Blog — Manan Lad",
+      fr: "Blog — Manan Lad",
+      it: "Blog — Manan Lad",
+      ja: "ブログ — Manan Lad",
+      zh: "博客 — Manan Lad"
     },
     "meta.title.info": {
-      en: "Info — Your Name",
-      fr: "Infos — Your Name",
-      it: "Info — Your Name",
-      ja: "情報 — Your Name",
-      zh: "信息 — Your Name"
+      en: "Info — Manan Lad",
+      fr: "Infos — Manan Lad",
+      it: "Info — Manan Lad",
+      ja: "情報 — Manan Lad",
+      zh: "信息 — Manan Lad"
     },
     "meta.title.photography": {
-      en: "Photography — Your Name",
-      fr: "Photographie — Your Name",
-      it: "Fotografia — Your Name",
-      ja: "写真 — Your Name",
-      zh: "摄影 — Your Name"
+      en: "Photography — Manan Lad",
+      fr: "Photographie — Manan Lad",
+      it: "Fotografia — Manan Lad",
+      ja: "写真 — Manan Lad",
+      zh: "摄影 — Manan Lad"
     },
     "meta.title.releases": {
-      en: "Release notes — Your Name",
-      fr: "Notes de version — Your Name",
-      it: "Note di rilascio — Your Name",
-      ja: "リリースノート — Your Name",
-      zh: "更新日志 — Your Name"
+      en: "Release notes — Manan Lad",
+      fr: "Notes de version — Manan Lad",
+      it: "Note di rilascio — Manan Lad",
+      ja: "リリースノート — Manan Lad",
+      zh: "更新日志 — Manan Lad"
     },
     "meta.title.apps": {
-      en: "Apps — Your Name",
-      fr: "Apps — Your Name",
-      it: "App — Your Name",
-      ja: "アプリ — Your Name",
-      zh: "应用 — Your Name"
+      en: "Apps — Manan Lad",
+      fr: "Apps — Manan Lad",
+      it: "App — Manan Lad",
+      ja: "アプリ — Manan Lad",
+      zh: "应用 — Manan Lad"
     },
     "meta.title.settings": {
-      en: "Settings — Your Name",
-      fr: "Réglages — Your Name",
-      it: "Impostazioni — Your Name",
-      ja: "設定 — Your Name",
-      zh: "设置 — Your Name"
+      en: "Settings — Manan Lad",
+      fr: "Réglages — Manan Lad",
+      it: "Impostazioni — Manan Lad",
+      ja: "設定 — Manan Lad",
+      zh: "设置 — Manan Lad"
     },
     "meta.title.textbook": {
-      en: "Featured project — Your Name",
-      fr: "Projet phare — Your Name",
-      it: "Progetto in evidenza — Your Name",
-      ja: "注目プロジェクト — Your Name",
-      zh: "精选项目 — Your Name"
+      en: "Featured project — Manan Lad",
+      fr: "Projet phare — Manan Lad",
+      it: "Progetto in evidenza — Manan Lad",
+      ja: "注目プロジェクト — Manan Lad",
+      zh: "精选项目 — Manan Lad"
     },
     "meta.description.home": {
-      en: "Your Name is a Your Job Title at Your Company. Add a short, searchable description of who you are and what you do here.",
-      fr: "Your Name est Votre titre chez Votre entreprise. Ajoutez ici une courte description de qui vous êtes et de ce que vous faites.",
-      it: "Your Name è Il tuo titolo presso La tua azienda. Aggiungi qui una breve descrizione di chi sei e di cosa fai.",
-      ja: "Your Name は Your Company の Your Job Title です。ここにあなたの自己紹介を短く書いてください。",
-      zh: "Your Name 是 Your Company 的 Your Job Title。请在此处简要介绍你是谁、做什么。"
+      en: "Manan Lad is a Your Job Title at Your Company. Add a short, searchable description of who you are and what you do here.",
+      fr: "Manan Lad est Votre titre chez Votre entreprise. Ajoutez ici une courte description de qui vous êtes et de ce que vous faites.",
+      it: "Manan Lad è Il tuo titolo presso La tua azienda. Aggiungi qui una breve descrizione di chi sei e di cosa fai.",
+      ja: "Manan Lad は Your Company の Your Job Title です。ここにあなたの自己紹介を短く書いてください。",
+      zh: "Manan Lad 是 Your Company 的 Your Job Title。请在此处简要介绍你是谁、做什么。"
     },
     "meta.description.projects": {
-      en: "Personal projects by Your Name.",
-      fr: "Projets personnels de Your Name.",
-      it: "Progetti personali di Your Name.",
-      ja: "Your Name の個人プロジェクト。",
-      zh: "Your Name 的个人项目。"
+      en: "Personal projects by Manan Lad.",
+      fr: "Projets personnels de Manan Lad.",
+      it: "Progetti personali di Manan Lad.",
+      ja: "Manan Lad の個人プロジェクト。",
+      zh: "Manan Lad 的个人项目。"
     },
     "meta.description.experience": {
-      en: "Roles and experience of Your Name.",
-      fr: "Parcours et expérience de Your Name.",
-      it: "Ruoli ed esperienza di Your Name.",
-      ja: "Your Name の経歴と職務経験。",
-      zh: "Your Name 的经历与工作背景。"
+      en: "Roles and experience of Manan Lad.",
+      fr: "Parcours et expérience de Manan Lad.",
+      it: "Ruoli ed esperienza di Manan Lad.",
+      ja: "Manan Lad の経歴と職務経験。",
+      zh: "Manan Lad 的经历与工作背景。"
     },
     "meta.description.resources": {
-      en: "Notes, cheat sheets and other resources published by Your Name.",
-      fr: "Notes, fiches et autres ressources publiées par Your Name.",
-      it: "Note, schede e altre risorse pubblicate da Your Name.",
-      ja: "Your Name が公開しているノートやチートシートなどのリソース。",
-      zh: "Your Name 发布的笔记、速查表及其他资源。"
+      en: "Notes, cheat sheets and other resources published by Manan Lad.",
+      fr: "Notes, fiches et autres ressources publiées par Manan Lad.",
+      it: "Note, schede e altre risorse pubblicate da Manan Lad.",
+      ja: "Manan Lad が公開しているノートやチートシートなどのリソース。",
+      zh: "Manan Lad 发布的笔记、速查表及其他资源。"
     },
     "meta.description.music": {
-      en: "Music by Your Name.",
-      fr: "Musique de Your Name.",
-      it: "Musica di Your Name.",
-      ja: "Your Name の音楽。",
-      zh: "Your Name 的音乐。"
+      en: "Music by Manan Lad.",
+      fr: "Musique de Manan Lad.",
+      it: "Musica di Manan Lad.",
+      ja: "Manan Lad の音楽。",
+      zh: "Manan Lad 的音乐。"
     },
     "meta.description.blog": {
-      en: "Writing by Your Name.",
-      fr: "Textes de Your Name.",
-      it: "Scritti di Your Name.",
-      ja: "Your Name の文章。",
-      zh: "Your Name 的写作。"
+      en: "Writing by Manan Lad.",
+      fr: "Textes de Manan Lad.",
+      it: "Scritti di Manan Lad.",
+      ja: "Manan Lad の文章。",
+      zh: "Manan Lad 的写作。"
     },
     "meta.description.info": {
-      en: "Social profiles and contact details for Your Name.",
-      fr: "Profils et coordonnées de Your Name.",
-      it: "Profili e contatti di Your Name.",
-      ja: "Your Name のプロフィールと連絡先。",
-      zh: "Your Name 的社交档案与联系方式。"
+      en: "Social profiles and contact details for Manan Lad.",
+      fr: "Profils et coordonnées de Manan Lad.",
+      it: "Profili e contatti di Manan Lad.",
+      ja: "Manan Lad のプロフィールと連絡先。",
+      zh: "Manan Lad 的社交档案与联系方式。"
     },
     "meta.description.photography": {
-      en: "Photography by Your Name.",
-      fr: "Photographies de Your Name.",
-      it: "Fotografie di Your Name.",
-      ja: "Your Name の写真。",
-      zh: "Your Name 的摄影作品。"
+      en: "Photography by Manan Lad.",
+      fr: "Photographies de Manan Lad.",
+      it: "Fotografie di Manan Lad.",
+      ja: "Manan Lad の写真。",
+      zh: "Manan Lad 的摄影作品。"
     },
     "meta.description.releases": {
       en: "Changelog and release history for this site.",
@@ -169,11 +169,11 @@
       zh: "本网站的更新记录。"
     },
     "meta.description.apps": {
-      en: "Apps and tools built by Your Name.",
-      fr: "Applications et outils créés par Your Name.",
-      it: "App e strumenti creati da Your Name.",
-      ja: "Your Name が作ったアプリとツール。",
-      zh: "Your Name 开发的应用与工具。"
+      en: "Apps and tools built by Manan Lad.",
+      fr: "Applications et outils créés par Manan Lad.",
+      it: "App e strumenti creati da Manan Lad.",
+      ja: "Manan Lad が作ったアプリとツール。",
+      zh: "Manan Lad 开发的应用与工具。"
     },
     "meta.description.settings": {
       en: "Site settings.",
@@ -183,18 +183,18 @@
       zh: "网站设置。"
     },
     "meta.description.textbook": {
-      en: "A featured project by Your Name.",
-      fr: "Un projet phare de Your Name.",
-      it: "Un progetto in evidenza di Your Name.",
-      ja: "Your Name の注目プロジェクト。",
-      zh: "Your Name 的精选项目。"
+      en: "A featured project by Manan Lad.",
+      fr: "Un projet phare de Manan Lad.",
+      it: "Un progetto in evidenza di Manan Lad.",
+      ja: "Manan Lad の注目プロジェクト。",
+      zh: "Manan Lad 的精选项目。"
     },
     "meta.blogPostTitle": {
-      en: "Blog Post | Your Name",
-      fr: "Article | Your Name",
-      it: "Articolo | Your Name",
-      ja: "ブログ記事 | Your Name",
-      zh: "博客文章 | Your Name"
+      en: "Blog Post | Manan Lad",
+      fr: "Article | Manan Lad",
+      it: "Articolo | Manan Lad",
+      ja: "ブログ記事 | Manan Lad",
+      zh: "博客文章 | Manan Lad"
     },
     "nav.home": { en: "introduction", fr: "introduction", it: "introduzione", ja: "紹介", zh: "介绍" },
     "nav.projects": { en: "personal projects", fr: "projets personnels", it: "progetti personali", ja: "個人プロジェクト", zh: "个人项目" },
@@ -360,7 +360,7 @@
     "apps.title": { en: "apps", fr: "apps", it: "app", ja: "アプリ", zh: "应用" },
     "apps.seeAll": { en: "see all apps", fr: "voir toutes les apps", it: "vedi tutte le app", ja: "すべてのアプリを見る", zh: "查看全部应用" },
 
-    "footer.copyright": { en: "© 2026 Your Name. All rights reserved.", fr: "© 2026 Your Name. Tous droits réservés.", it: "© 2026 Your Name. Tutti i diritti riservati.", ja: "© 2026 Your Name. All rights reserved.", zh: "© 2026 Your Name. 保留所有权利。" },
+    "footer.copyright": { en: "© 2026 Manan Lad. All rights reserved.", fr: "© 2026 Manan Lad. Tous droits réservés.", it: "© 2026 Manan Lad. Tutti i diritti riservati.", ja: "© 2026 Manan Lad. All rights reserved.", zh: "© 2026 Manan Lad. 保留所有权利。" },
     "footer.perfMode": { en: "performance mode", fr: "mode performance", it: "modalità prestazioni", ja: "パフォーマンスモード", zh: "性能模式" },
     "footer.selectTheme": { en: "select theme", fr: "choisir le thème", it: "seleziona tema", ja: "テーマを選択", zh: "选择主题" },
     "footer.videoBg": {
@@ -420,11 +420,11 @@
     "bp.loadingAria": { en: "Loading post", fr: "Chargement de l'article", it: "Caricamento articolo", ja: "記事を読み込み中", zh: "正在加载文章" },
 
     "error404.eyebrow": {
-      en: "Your Name's Portfolio",
-      fr: "Portfolio de Your Name",
-      it: "Portfolio di Your Name",
-      ja: "Your Name のポートフォリオ",
-      zh: "Your Name 的作品集"
+      en: "Manan Lad's Portfolio",
+      fr: "Portfolio de Manan Lad",
+      it: "Portfolio di Manan Lad",
+      ja: "Manan Lad のポートフォリオ",
+      zh: "Manan Lad 的作品集"
     },
     "error404.kicker": { en: "error 404", fr: "erreur 404", it: "errore 404", ja: "エラー 404", zh: "错误 404" },
     "error404.title": { en: "Page Not Found", fr: "Page introuvable", it: "Pagina non trovata", ja: "ページが見つかりません", zh: "页面未找到" },
